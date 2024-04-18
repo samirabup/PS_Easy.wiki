@@ -5,6 +5,8 @@
 /**
  * 21:  Merge two linked list which are ordered
  */
+
+
 fun mergeTwoLists(list1: ListNode?, list2: ListNode?): ListNode? {
     val dummy = ListNode(0)
     var current: ListNode? = dummy
@@ -31,6 +33,19 @@ fun mergeTwoLists(list1: ListNode?, list2: ListNode?): ListNode? {
 
     return dummy.next
     }
+
+/**
+ * Print Linked List V1
+ */
+fun printLinkedListV1(node: ListNode?){
+    var current = node
+    while (current != null){
+        print("${current.`val`}->")
+        current = current.next
+    }
+    println("null")
+}
+
 ```
 
 # All Five Solution's Test Case

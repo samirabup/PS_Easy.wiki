@@ -91,7 +91,7 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
 ```
 
 
-# Two Sum II
+# 167.Two Sum II
 
 [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 ```kotlin
@@ -122,7 +122,7 @@ fun twoSum2( numbers : IntArray, target : Int) : IntArray {
 }
 ```
 
-# Maximum Subarray
+# 53.Maximum Subarray
 
 [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
 
@@ -146,5 +146,32 @@ fun maxSubArray(nums: IntArray): Int {
         maxSum = maxOf(maxSum, currentSum)
     }
     return maxSum
+}
+```
+# 198:House Robber
+
+[198. House Robber](https://leetcode.com/problems/house-robber/)
+
+```kotlin
+/**
+ * 198:House Robber
+ * given an array representing the amount of money in each house along a street.
+ * You can't rob two adjacent houses due to security alarms.
+ * The task is to determine the maximum amount of money you can rob without alerting the police.
+ *  nums = intArrayOf(2, 7, 9, 3, 1)
+ *  output = 12
+ *  can rob at (2,9,1)
+ */
+fun rob(nums: IntArray): Int {
+    var prevMax = 0
+    var currMax = 0
+
+    for(num in nums){
+        val temp = currMax
+        currMax = maxOf(prevMax + num , currMax)
+        prevMax = temp
+    }
+
+    return currMax
 }
 ```

@@ -89,3 +89,32 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
     throw IllegalArgumentException("No two sum solution")
 }
 ```
+
+```kotlin
+# Two Sum II
+[167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+/**
+ * 167:TwoSum-2-input array is sorted
+ * Given int ascending ordered array and a target.
+ * We have to find the two number's index which are the sum.
+ * Assuming only one answer is available.Index count from 1.
+ * array = [2,7,11,15]
+ * target =9
+ * Output = (1,2)
+*/
+
+fun twoSum2( numbers : IntArray, target : Int) : IntArray {
+    var left = 0
+    var right = numbers.size - 1
+
+    while (left<right){
+        var sum = numbers[left]+numbers[right]
+        when{
+            sum == target -> return intArrayOf(left+1, right+1)
+            sum < target -> left++
+            sum > target -> right--
+        }
+    }
+    throw IllegalArgumentException("NO TWO SUM SOLUTION")
+}
+```

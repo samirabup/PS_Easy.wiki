@@ -32,3 +32,20 @@ fun mergeTwoLists(list1: ListNode?, list2: ListNode?): ListNode? {
     return dummy.next
     }
 ```
+
+# All Five Solution's Test Case
+
+```kotlin
+fun main(){
+  //21:  Merge two linked list which are ordered
+    var l1 = ListNode(1)
+    l1.next = ListNode(3)
+    l1.next!!.next = ListNode(4)
+
+    var l2 = ListNode(1)
+    l2.next = ListNode(2)
+    l2.next!!.next = ListNode(4)
+
+    printLinkedListV1(mergeTwoLists(listNode1 = l1, listNode2= l2))
+}
+```

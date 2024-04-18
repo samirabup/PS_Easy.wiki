@@ -175,3 +175,37 @@ fun rob(nums: IntArray): Int {
     return currMax
 }
 ```
+
+# Implementation of these 5 solution:
+
+```kotlin
+fun main() {
+    //Valid Anagram
+    val s = "anagram"
+    val t = "nagaram"
+    println("Are \"$s\" and \"$t\" valid anagrams? ${isAnagram(s, t)}") // Output: true
+
+    //two sum
+    val nums = intArrayOf(2, 7, 11, 15)
+    val target = 9
+    val result = twoSum(nums, target)
+    println("Indices of the two numbers that add up to $target: ${result.joinToString()}")
+
+
+    //198:House Robber
+    //val nums = intArrayOf(2, 7,1,7)
+    println("Maximum amount of money that can be robbed: ${rob1(nums)}")
+
+
+    //21:  Merge two linked list which are ordered
+    var l1 = ListNode(1)
+    l1.next = ListNode(3)
+    l1.next!!.next = ListNode(4)
+
+    var l2 = ListNode(1)
+    l2.next = ListNode(2)
+    l2.next!!.next = ListNode(4)
+
+    printLinkedListV1(mergeTwoLists(listNode1 = l1, listNode2= l2))
+}
+```

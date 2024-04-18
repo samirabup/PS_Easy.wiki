@@ -90,11 +90,11 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
 }
 ```
 
-```kotlin
 
 # Two Sum II
 
 [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+```kotlin
 
 /**
  * 167:TwoSum-2-input array is sorted
@@ -121,11 +121,13 @@ fun twoSum2( numbers : IntArray, target : Int) : IntArray {
     throw IllegalArgumentException("NO TWO SUM SOLUTION")
 }
 ```
-```kotlin
 
 # Maximum Subarray
 
 [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
+
+```kotlin
+
 
 /**
  * 53:Maximum Subarray

@@ -1,9 +1,10 @@
 ```kotlin
-/**242: Valid Anagram
-Given two string s and t, return true if s is valid anagram of t otherwise false.
-s = anagram
-t = nagaram
-Output=true
+/**
+ * 242: Valid Anagram
+ * Given two string s and t, return true if s is valid anagram of t otherwise false.
+ * s = anagram
+ * t = nagaram
+ * Output=true
  */
     fun isAnagram(s: String, t: String): Boolean {
         if(s.length != t.length){

@@ -54,4 +54,38 @@ fun isAnagram(s: String, t: String): Boolean {
     // Check if all character counts are zero
     return charCount.all { it == 0 }
 }
+
+/**
+*AnotherSolution
+*/
+fun isAnagram(s: String, t: String): Boolean {
+    // If lengths are not equal, they can't be anagrams
+    if (s.length != t.length) return false
+
+    val charArrayS = s.lowercase().toCharArray().sortedArray()
+    val charArrayT = t.lowercase().toCharArray().sortedArray()
+
+    return charArrayS.contentEquals(charArrayT)
+}
+```
+# 1.Two Sum
+[1. Two Sum](https://leetcode.com/problems/two-sum/)
+
+```kotlin
+/**
+ * 1. Two Sum - Input array is not sorted
+ */
+fun twoSum(nums: IntArray, target: Int): IntArray {
+    val map = HashMap<Int, Int>()
+
+    for (i in nums.indices) {
+        val complement = target - nums[i]
+        if (map.containsKey(complement)) {
+            return intArrayOf(map[complement]!!, i)
+        }
+        map[nums[i]] = i
+    }
+
+    throw IllegalArgumentException("No two sum solution")
+}
 ```

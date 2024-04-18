@@ -1,4 +1,4 @@
-# 242: Valid Anagram
+ # 242: Valid Anagram
 
 [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/)
 
@@ -91,8 +91,11 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
 ```
 
 ```kotlin
+
 # Two Sum II
+
 [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+
 /**
  * 167:TwoSum-2-input array is sorted
  * Given int ascending ordered array and a target.
@@ -119,8 +122,11 @@ fun twoSum2( numbers : IntArray, target : Int) : IntArray {
 }
 ```
 ```kotlin
+
 # Maximum Subarray
+
 [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
+
 /**
  * 53:Maximum Subarray
  * Given an int array nums, find the contiguous subarray,

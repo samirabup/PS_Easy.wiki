@@ -118,3 +118,25 @@ fun twoSum2( numbers : IntArray, target : Int) : IntArray {
     throw IllegalArgumentException("NO TWO SUM SOLUTION")
 }
 ```
+```kotlin
+# Maximum Subarray
+[53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
+/**
+ * 53:Maximum Subarray
+ * Given an int array nums, find the contiguous subarray,
+ * (containing at least one number) which has the largest sum and return it's sum.
+ * nums = [-2,1,-3,4,-1,2,1,-5,4]
+ * output = 6
+ * Explanation:[4,-1,2,1] has the maximum sum 6
+ */
+fun maxSubArray(nums: IntArray): Int {
+    var maxSum = nums[0]
+    var currentSum = nums[0]
+
+    for(i in 1 until nums.size){
+        currentSum = maxOf(nums[i], currentSum+nums[i])
+        maxSum = maxOf(maxSum, currentSum)
+    }
+    return maxSum
+}
+```

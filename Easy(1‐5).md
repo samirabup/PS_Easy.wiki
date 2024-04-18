@@ -191,6 +191,9 @@ fun main() {
     val result = twoSum(nums, target)
     println("Indices of the two numbers that add up to $target: ${result.joinToString()}")
 
+    //Maximum Subarray
+    val nums = intArrayOf(-2, 1, -3, 4, -1, 2, 1, -5, 4)
+    println("Maximum subarray sum: ${maxSubArray(nums)}") // Output: 6 (corresponding to [4, -1, 2, 1])
 
     //198:House Robber
     //val nums = intArrayOf(2, 7,1,7)
